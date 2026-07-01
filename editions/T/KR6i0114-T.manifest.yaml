@@ -1,0 +1,74 @@
+canonical_identifier: bkk:krp/KR6i0114/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0114/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 無所有菩薩經
+  identifiers:
+    krp: KR6i0114
+    cbeta: T14n0485
+    cbeta_old_id: T14n0485
+    authorityid: CA0003438
+    json_key: T0485
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0485.xml
+    old_id: T14n0485
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0114_000-T.yaml, hash: 'sha256:0ab23b153a2a0d91393216cbe435a829a4952e1dfab398a06689e15ff1a3cd92'}
+  - {seq: 1, filename: KR6i0114_001-T.yaml, hash: 'sha256:6434a181be24c48ca66aa99999e3321eb303489713a75432325da4af6b41cdeb'}
+  - {seq: 2, filename: KR6i0114_002-T.yaml, hash: 'sha256:99f22733396aa375917d3a5f9ae812d1af0638561ad1d7bb27f072385e60dfbb'}
+  - {seq: 3, filename: KR6i0114_003-T.yaml, hash: 'sha256:2e0b8f4afbbe46e27e786f1190ae1e3fe15486a9a11e7742fa7ca4d16c02ae81'}
+  - {seq: 4, filename: KR6i0114_004-T.yaml, hash: 'sha256:d78ec24b7691c1f8ae676273765943ff077a9b85e3a82048195e6273221f8169'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0114_000-T.markers.yaml, hash: 'sha256:ac48f130bf1694c76349bff9d74001989040bbe25e8dea9939f7b1b3e1e116ec'}
+  - {seq: 1, role: markers, filename: assets/KR6i0114_001-T.markers.yaml, hash: 'sha256:5fd16482a2668e9e89b5d0ea86baa37ea998ff10ca3f91f0514f193015572658'}
+  - {seq: 2, role: markers, filename: assets/KR6i0114_002-T.markers.yaml, hash: 'sha256:2acf8e0a858c563a9f5614709d771cc9e879601a15d291299fe1e4538cf9dce5'}
+  - {seq: 3, role: markers, filename: assets/KR6i0114_003-T.markers.yaml, hash: 'sha256:e5b1806ea65d241af8b365538f883c0ba12c290454320eacd9835dc182b7a63b'}
+  - {seq: 4, role: markers, filename: assets/KR6i0114_004-T.markers.yaml, hash: 'sha256:49b0aa9633fc44d5789ec2faa88e16d888c7895626eda04c95c60afd378ebb7c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0114_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 6844
+  label: 無所有菩薩經卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0114_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 6686
+  label: 無所有菩薩經卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0114_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 7132
+  label: 無所有菩薩經卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0114_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 7454
+  label: 無所有菩薩經卷第四
+  type: juan
+  level: 1
+hash: sha256:4f2aa9c177b65de9f81c865f7ed85fa32139bdc85d8868ae579ffddea1cead2b

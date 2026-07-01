@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0114/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 無所有菩薩經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0485.xml
+    old_id: T14n0485
+hash: sha256:0ab23b153a2a0d91393216cbe435a829a4952e1dfab398a06689e15ff1a3cd92
