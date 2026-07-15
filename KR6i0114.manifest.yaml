@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0114/v1
 canonical_location: https://kanripo.org/bkk/KR6i0114/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 無所有菩薩經
   identifiers:
@@ -40,16 +40,16 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0114_000.yaml, hash: 'sha256:0ab23b153a2a0d91393216cbe435a829a4952e1dfab398a06689e15ff1a3cd92'}
-  - {seq: 1, filename: KR6i0114_001.yaml, hash: 'sha256:6434a181be24c48ca66aa99999e3321eb303489713a75432325da4af6b41cdeb'}
-  - {seq: 2, filename: KR6i0114_002.yaml, hash: 'sha256:99f22733396aa375917d3a5f9ae812d1af0638561ad1d7bb27f072385e60dfbb'}
-  - {seq: 3, filename: KR6i0114_003.yaml, hash: 'sha256:2e0b8f4afbbe46e27e786f1190ae1e3fe15486a9a11e7742fa7ca4d16c02ae81'}
-  - {seq: 4, filename: KR6i0114_004.yaml, hash: 'sha256:d78ec24b7691c1f8ae676273765943ff077a9b85e3a82048195e6273221f8169'}
+  - {seq: 1, filename: KR6i0114_001.yaml, hash: 'sha256:82d12daf606735784e033b7cc88e84a25d2bc3391afe1e14288ebedaf105a272'}
+  - {seq: 2, filename: KR6i0114_002.yaml, hash: 'sha256:28208f9b0b074aa0136d68077216b50c2450abb426fd387de783e318f2719ad9'}
+  - {seq: 3, filename: KR6i0114_003.yaml, hash: 'sha256:20a92cf748100f01a089e0de7fa6d6aaacae5b13f084ae4429b16cb89f4c011f'}
+  - {seq: 4, filename: KR6i0114_004.yaml, hash: 'sha256:f657dde55399771ff8d9fb7f286e7806d3b48d2bad40123215ebc16d67b84ba1'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0114_000.markers.yaml, hash: 'sha256:e4958c26986d766c8d676fb2a11ca4b6d01f9413617ced52ccddfd0503d2ece5'}
-  - {seq: 1, role: markers, filename: assets/KR6i0114_001.markers.yaml, hash: 'sha256:b696480ef2b53b90e345db20ce754298de668018581811983ef9ea4ff5cf5a9e'}
-  - {seq: 2, role: markers, filename: assets/KR6i0114_002.markers.yaml, hash: 'sha256:863ee19001ff07e6c63e5b768c9be323eefb98f6acb8036ff880e670fb3e58be'}
-  - {seq: 3, role: markers, filename: assets/KR6i0114_003.markers.yaml, hash: 'sha256:38fa845269f298c33bfb57624cc600e58e511c04237ed12a36a4a09b1a39fb70'}
-  - {seq: 4, role: markers, filename: assets/KR6i0114_004.markers.yaml, hash: 'sha256:06653e7df3ed39d631a39958c5d05237d4b46dce7062cacdd16c213cea5c9f5d'}
+  - {seq: 1, role: markers, filename: assets/KR6i0114_001.markers.yaml, hash: 'sha256:763ee43bbc593e4f256cfe2d89b2388ddaa5ab1f31db25e2a33f0ac08c6fdc92'}
+  - {seq: 2, role: markers, filename: assets/KR6i0114_002.markers.yaml, hash: 'sha256:39c0f054f31f66c916fabed8b0eb4e141114bb5fce5544a3b0550a4328f630d4'}
+  - {seq: 3, role: markers, filename: assets/KR6i0114_003.markers.yaml, hash: 'sha256:6e736251894f4f4ac01af3c0b3d352b63430738ce2b4d09a7aa8d83bcfccf145'}
+  - {seq: 4, role: markers, filename: assets/KR6i0114_004.markers.yaml, hash: 'sha256:e666f9b764f706db0526a8789eec39dc5c9e8d63c4ff4065174b07dbc16cd9d5'}
 table_of_contents:
 - ref:
     seq: 1
@@ -91,4 +91,7 @@ table_of_contents:
   label: 無所有菩薩經卷第四
   type: juan
   level: 1
-hash: sha256:8d3aa3a8d12d982de746351422ded7305fb46a78e77897c161c699b719adc124
+hash: sha256:c143c53cb4bee5eef5947752be485078109c94d275144a1e840f92a5a99992c7
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
